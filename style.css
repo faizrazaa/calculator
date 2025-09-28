@@ -1,0 +1,165 @@
+body{
+    margin: 0px;
+}
+.container{
+    height: 100vh;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background: url("./image/a-futuristic-holographic-cover-design-sh_XH8q_njsTFeAScaCqh_65Q_ZdhERBHSQ2ikGYPKJvhQug.jpeg") no-repeat center center fixed;
+    background-size: cover;
+}
+.calculator{
+    height: 600px;
+    width: 400px;
+    border: 2px solid #3A506B;
+    background-color: #0A0F29;
+    border-radius: 18px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.6);
+}
+.title{
+    margin: 15px;
+    text-align: center;
+   font-size: 1.5rem; 
+   width: 150px;
+   height: 25px;
+   border: 2px solid #283593;
+   justify-self: flex-end;
+   background-color: #1A237E;
+   color: #FFFFFF;
+   font-family: 'Montserrat', sans-serif;
+   /* display: flex; */
+}
+.title > span{
+    color: #db2020;
+    font-weight: 600;
+}
+#faiz{
+    color: rgb(77, 255, 231);
+    text-align: center;
+    margin-left: 15px;
+    margin-top: 20px;
+    text-decoration: none;
+    cursor: pointer;
+}
+#faiz:hover{
+    color: #00E5FF;
+}
+#heading{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+
+}
+
+.output-area{
+    height:75px;
+    width: 100%;
+    border: 4px solid ;
+    /* background-color: lightgrey; */
+    /* text-align: center; */
+    display: flex;
+    flex-direction: column;
+    /* font-size: 2rem; */
+    align-items: center;
+    border-radius: 12px;
+    box-sizing: border-box;
+    border-color:#00B8D4;
+    background-color: #101820;
+    border-left-color: transparent;
+    border-right-color: transparent;
+    }
+    #result{
+        width: 100%;
+        height: 30px;
+        font-size: 1.5rem;
+        text-align: left;
+        padding: 2px;
+        border: none;
+        pointer-events: none;
+        background-color: #101820;
+        color: #00E5FF;
+
+    }
+
+#inputvalue{
+    width: 100%;
+    height: 30px;
+    margin-top: 0px;
+    font-size: 2rem;
+    text-align: right;
+    padding: 2px;
+    border: none;
+    box-sizing: border-box;
+    pointer-events: none;
+    background-color: #101820;
+    color: #00E5FF;
+  
+}
+
+
+
+    #buttons{
+        height: 430px;
+        width: 100%;
+        justify-self: center;
+        margin:5px;
+        justify-content: center;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+         /* border-color: #263238; */
+        align-items: center;
+    
+
+    }
+    .butns > button{
+        margin: 5px;
+       height: 75px;
+        width: 75px;
+        font-size: 2rem;
+        box-sizing: border-box;
+        border: 1px solid #4FC3F7;
+        background-color: lightgrey;
+        background-color: #2D3E50;
+         color: #F5F5F5;
+        cursor: pointer;
+        border-radius: 8px;
+    }
+    #clc,#del,#del,#eqal{
+        background-color: #B71C1C;
+        color: #FFFFFF;
+        border-color: #880E0E;
+        border-radius: 12px;
+    }
+    #del{
+       background-color:  #D84315;
+       border-color: #BF360C;
+       
+    }
+    #eqal{
+        background-color: #00695C;
+        border-color: #004D40;
+    }
+   @media (max-width: 500px) {
+    .container{
+    height: 100%;
+    width: 100%;
+    
+    /* margin: 20px; */
+    background: url("./image/a-vibrant-science-themed-poster-showcasi_zYC3P2xKT02uK33vPIfY0A_MDL5ruk7Qry3TT0ao8undQ.jpeg") no-repeat center center fixed;
+    background-size: cover;
+}
+  .calculator {
+   height: 550px;  
+   width: 350;
+   margin: 10px 0px;
+   padding-bottom: 20px;
+   
+  }
+  .output-area{
+    height: 70px;
+  }
+}
